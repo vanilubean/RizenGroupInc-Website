@@ -30,15 +30,6 @@ body::before {
   z-index: -1;
 }
 
-header {
-  background: linear-gradient(
-    to bottom,
-    #6e2a25 0%,      /* darker red — visible at TOP of header */
-    #8F3932 80%,     /* already body color before the bottom */
-    #8F3932 100%     /* stays body color through the bottom edge */
-  );
-}
-
 /* HEADER */
 @media (max-width: 750px) {
   header nav a p      {  font-size: .75rem; }
@@ -65,6 +56,7 @@ header a h1:hover     { color: #f65454 !important; }
 
     padding-block: 15rem;  
     background:
+        linear-gradient(to bottom, #6e2a25 0%, #8F3932 80%, #8F3932 100%),
         url('images/service-dining/restaurant.png') center/cover no-repeat;
 }
 .hero-logo {
