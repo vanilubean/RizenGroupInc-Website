@@ -33,8 +33,9 @@ body::before {
 header {
   background: linear-gradient(
     to bottom,
-    #6e2a25 0%,
-    #8F3932 100%
+    #6e2a25 0%,      /* darker red — visible at TOP of header */
+    #8F3932 80%,     /* already body color before the bottom */
+    #8F3932 100%     /* stays body color through the bottom edge */
   );
 }
 
