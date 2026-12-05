@@ -45,11 +45,7 @@ header nav a p:hover  { color: #f65454 !important; }
 header a h1:hover     { color: #f65454 !important; }
 
 /* HERO */
-.hero {
-  width: 100%;
-
-  box-shadow: 0 50px 50px rgba(243, 154, 174, 1);
-}
+.hero { width: 100%; }
 .hero-content {
     z-index: 1;
     position: relative;
