@@ -30,6 +30,14 @@ body::before {
   z-index: -1;
 }
 
+header {
+  background: linear-gradient(
+    to bottom,
+    #6e2a25 0%,
+    #8F3932 100%
+  );
+}
+
 /* HEADER */
 @media (max-width: 750px) {
   header nav a p      {  font-size: .75rem; }
